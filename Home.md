@@ -20,12 +20,12 @@
 
 ## Antworten bei Recurring Events
 Query:
-'''
+```
 events = cal.date_search(dt(2015, 6, 1), dt(2015, 7, 31))
-'''
+```
 
 ### Calendarserver
-'''
+```
 print(ev.data)
 BEGIN:VCALENDAR
 VERSION:2.0
@@ -108,11 +108,13 @@ TRANSP:OPAQUE
 X-MOZ-GENERATION:6
 END:VEVENT
 END:VCALENDAR
-'''
+```
 Mehrere vevents als ein Event, Recurring-Events expandiert.
 
 ## Antwortzeiten
 Query:
+```
 %prun events = cal.date_search(dt(2015, 3, 1), dt(2015, 4, 1))
 365825 function calls (359092 primitive calls) in 1.144 seconds
 len(events) = 80
+```
